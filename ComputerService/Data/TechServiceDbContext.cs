@@ -19,10 +19,10 @@ namespace ComputerService.Data
         }
 
 
-        DbSet<Customer> Customers { get; set; }
-        DbSet<Device> Devices { get; set; }
-        DbSet<RepairOrder> RepairOrders { get; set; }
-        DbSet<RepairTask> RepairTasks { get; set; }
+        public DbSet<Customer> Customers { get; set; }
+        public DbSet<Device> Devices { get; set; }
+        public DbSet<RepairOrder> RepairOrders { get; set; }
+        public DbSet<RepairTask> RepairTasks { get; set; }
 
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
